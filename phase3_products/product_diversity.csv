@@ -1,0 +1,6 @@
+product_diversity,customer_count,percentage,avg_unique_products,avg_total_items
+1-10 products,12549,6.1,6.7,15.8
+11-25 products,33893,16.4,18.3,35.9
+26-50 products,55965,27.1,37.5,71.2
+51-100 products,61362,29.8,71.7,155.3
+100+ products,42440,20.6,157.1,445.1

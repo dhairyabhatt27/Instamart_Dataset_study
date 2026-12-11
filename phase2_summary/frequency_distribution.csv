@@ -1,0 +1,6 @@
+frequency_bucket,customer_count,percentage,avg_orders_in_bucket
+2-5 orders (Low),43576,21.1,4.4
+6-10 orders (Medium),60937,29.6,7.7
+11-20 orders (High),50965,24.7,14.7
+21-50 orders (Very High),39821,19.3,31.3
+50+ orders (Super Users),10910,5.3,69.9

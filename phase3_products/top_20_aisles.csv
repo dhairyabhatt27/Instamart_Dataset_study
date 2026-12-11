@@ -1,0 +1,21 @@
+aisle_id,aisle,department,total_products,total_items_sold,unique_customers,avg_reorder_rate_pct,pct_of_total_items
+24,fresh fruits,produce,382,3792661,179301,71.9,11.2
+83,fresh vegetables,produce,569,3568630,161382,59.5,10.6
+123,packaged vegetables fruits,produce,615,1843806,162563,63.9,5.5
+120,yogurt,dairy eggs,1026,1507583,127168,68.7,4.5
+21,packaged cheese,dairy eggs,891,1021462,136231,58.6,3.0
+84,milk,dairy eggs,243,923659,111861,78.2,2.7
+115,water seltzer sparkling water,beverages,344,878150,102711,73.0,2.6
+107,chips pretzels,snacks,989,753739,115200,58.9,2.2
+91,soy lactosefree,dairy eggs,293,664493,99031,69.2,2.0
+112,bread,bakery,557,608469,106520,67.1,1.8
+31,refrigerated,beverages,674,599109,87982,66.3,1.8
+116,frozen produce,frozen,361,545107,102792,54.2,1.6
+37,ice cream ice,frozen,1091,521101,92406,49.2,1.5
+78,crackers,snacks,747,478430,92840,57.0,1.4
+3,energy granola bars,snacks,832,473835,65678,59.8,1.4
+86,eggs,dairy eggs,125,472009,95083,70.6,1.4
+96,lunch meat,deli,373,412087,80585,60.7,1.2
+38,frozen meals,frozen,880,408520,60563,55.9,1.2
+92,baby food formula,babies,718,395654,26603,58.9,1.2
+16,fresh herbs,produce,86,393793,79203,51.7,1.2

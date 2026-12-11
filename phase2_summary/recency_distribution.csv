@@ -1,0 +1,5 @@
+recency_bucket,customer_count,percentage
+0-7 days (Very Recent),58593,28.4
+8-14 days (Recent),41431,20.1
+15-21 days (Moderate),24547,11.9
+22-30 days (At Risk),81638,39.6

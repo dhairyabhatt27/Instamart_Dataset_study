@@ -1,0 +1,8 @@
+segment,customer_count,total_items_purchased,avg_items_per_customer,pct_of_total_volume,segment_value_score
+Champions,54766,19367294,354.0,57.3,19367294.0
+Loyal Customers,32307,4699555,145.0,13.9,4699555.0
+At Risk,18205,3906623,215.0,11.6,3906623.0
+Lost,44986,2110004,47.0,6.2,2110004.0
+Needs Attention,18447,1837436,100.0,5.4,1837436.0
+New Customers,27985,1416056,51.0,4.2,1416056.0
+Promising,9513,482138,51.0,1.4,482138.0

@@ -1,0 +1,5 @@
+clv_tier,customer_count,percentage,avg_lifetime_orders,avg_lifetime_items,avg_clv_score,min_clv_score,max_clv_score,total_items_from_tier,pct_of_total_volume
+Platinum,22682,11.0,49.3,636.0,1113.7,622.7,6913.9,14435124,42.7
+Gold,30930,15.0,25.9,263.0,429.4,300.6,622.6,8119155,24.0
+Silver,51550,25.0,14.7,130.0,200.1,130.6,300.6,6693396,19.8
+Bronze,101047,49.0,7.4,45.0,64.8,4.0,130.6,4571431,13.5

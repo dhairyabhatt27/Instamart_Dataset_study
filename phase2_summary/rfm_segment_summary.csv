@@ -1,0 +1,8 @@
+segment,customer_count,percentage,avg_days_since_last_order,avg_total_orders,avg_items_per_order,avg_recency_score,avg_frequency_score,avg_basket_score
+Champions,54766,26.6,6.7,34.9,10.4,4.6,4.6,3.1
+Lost,44986,21.8,29.2,5.5,9.2,2.0,1.5,2.8
+Loyal Customers,32307,15.7,12.4,14.6,10.4,3.8,3.4,3.1
+New Customers,27985,13.6,7.7,5.6,9.7,4.5,1.5,2.9
+Needs Attention,18447,8.9,28.9,10.4,10.2,2.0,3.0,3.0
+At Risk,18205,8.8,28.4,21.5,10.3,2.0,4.3,3.1
+Promising,9513,4.6,18.0,5.6,9.8,3.0,1.5,2.9

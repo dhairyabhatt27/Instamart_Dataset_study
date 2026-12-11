@@ -1,0 +1,51 @@
+product_id,product_name,aisle,department,times_ordered,unique_customers,reorder_rate_pct,avg_cart_position
+24852,Banana,fresh fruits,produce,491291,76125,84.5,4.9
+13176,Bag of Organic Bananas,fresh fruits,produce,394930,65655,83.4,5.1
+21137,Organic Strawberries,fresh fruits,produce,275577,61129,77.8,7.3
+21903,Organic Baby Spinach,packaged vegetables fruits,produce,251705,56766,77.4,7.4
+47209,Organic Hass Avocado,fresh fruits,produce,220877,44704,79.8,6.8
+47766,Organic Avocado,fresh fruits,produce,184224,43954,76.1,6.4
+47626,Large Lemon,fresh fruits,produce,160792,48614,69.8,8.0
+16797,Strawberries,fresh fruits,produce,149445,44857,70.0,7.1
+26209,Limes,fresh fruits,produce,146660,46658,68.2,8.6
+27845,Organic Whole Milk,milk,dairy eggs,142813,24129,83.1,5.4
+27966,Organic Raspberries,packaged vegetables fruits,produce,142603,32915,76.9,7.2
+22935,Organic Yellow Onion,fresh vegetables,produce,117716,35550,69.8,8.5
+24964,Organic Garlic,fresh vegetables,produce,113936,36232,68.2,8.8
+45007,Organic Zucchini,fresh vegetables,produce,109412,33981,68.9,9.0
+39275,Organic Blueberries,packaged vegetables fruits,produce,105026,38720,63.1,8.2
+49683,Cucumber Kirby,fresh vegetables,produce,99728,30706,69.2,7.7
+28204,Organic Fuji Apple,fresh fruits,produce,92889,26652,71.3,7.0
+5876,Organic Lemon,fresh fruits,produce,91251,28205,69.1,8.1
+40706,Organic Grape Tomatoes,packaged vegetables fruits,produce,88078,30121,65.8,9.5
+8277,Apple Honeycrisp Organic,fresh fruits,produce,87272,23138,73.5,7.7
+4920,Seedless Red Grapes,packaged vegetables fruits,produce,86748,28702,66.9,8.2
+30391,Organic Cucumber,fresh vegetables,produce,85005,25947,69.5,8.6
+45066,Honeycrisp Apple,fresh fruits,produce,83320,22847,72.6,7.4
+42265,Organic Baby Carrots,packaged vegetables fruits,produce,80493,27542,65.8,8.7
+44632,Sparkling Water Grapefruit,water seltzer sparkling water,beverages,79245,18070,77.2,6.2
+49235,Organic Half & Half,cream,dairy eggs,79006,17205,78.2,6.1
+19057,Organic Large Extra Fancy Fuji Apple,fresh fruits,produce,78056,18567,76.2,7.5
+4605,Yellow Onions,fresh vegetables,produce,76929,31112,59.6,8.2
+21616,Organic Baby Arugula,packaged vegetables fruits,produce,75752,23883,68.5,8.5
+37646,Organic Gala Apples,fresh fruits,produce,75655,20149,73.4,7.6
+17794,Carrots,fresh vegetables,produce,75233,27018,64.1,8.6
+27104,Fresh Cauliflower,fresh vegetables,produce,74235,26447,64.4,9.1
+30489,Original Hummus,fresh dips tapenades,deli,74172,20262,72.7,8.4
+31717,Organic Cilantro,fresh herbs,produce,73050,27639,62.2,9.2
+27086,Half & Half,cream,dairy eggs,71641,17015,76.2,6.4
+46979,Asparagus,fresh vegetables,produce,71151,27109,61.9,8.8
+8518,Organic Red Onion,fresh vegetables,produce,70804,27047,61.8,9.4
+44359,Organic Small Bunch Celery,fresh vegetables,produce,70714,26093,63.1,9.2
+28985,Michigan Organic Kale,fresh vegetables,produce,70076,21291,69.6,7.5
+41950,Organic Tomato Cluster,fresh vegetables,produce,66827,22844,65.8,8.7
+26604,Organic Blackberries,fresh fruits,produce,64589,22451,65.2,8.4
+5077,100% Whole Wheat Bread,bread,bakery,63114,16528,73.8,7.1
+34126,Organic Italian Parsley Bunch,fresh herbs,produce,63021,24377,61.3,9.2
+22035,Organic Whole String Cheese,packaged cheese,dairy eggs,61669,14465,76.5,8.1
+39877,Organic Granny Smith Apple,fresh fruits,produce,61116,17825,70.8,8.0
+43352,Raspberries,packaged produce,produce,60919,19084,68.7,6.2
+35951,Organic Unsweetened Almond Milk,soy lactosefree,dairy eggs,60071,14513,75.8,6.6
+10749,Organic Red Bell Pepper,fresh vegetables,produce,59878,20311,66.1,9.0
+19660,Spring Water,water seltzer sparkling water,beverages,58312,10920,81.3,4.5
+9076,Blueberries,frozen produce,frozen,58269,24270,58.3,8.3

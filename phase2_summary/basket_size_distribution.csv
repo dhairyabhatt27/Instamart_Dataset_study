@@ -1,0 +1,6 @@
+basket_size_bucket,order_count,percentage,avg_items_in_bucket
+1-5 items (Small),1040538,31.1,3.2
+6-10 items (Medium),1039954,31.1,7.8
+11-20 items (Large),947742,28.3,14.5
+21-30 items (Very Large),248821,7.4,24.3
+30+ items (Bulk),69028,2.1,37.0

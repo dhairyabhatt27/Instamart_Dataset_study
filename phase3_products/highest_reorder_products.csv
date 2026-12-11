@@ -1,0 +1,51 @@
+product_id,product_name,aisle,department,total_orders,reorder_count,reorder_rate_pct,unique_customers
+9292,Half And Half Ultra Pasteurized,milk,dairy eggs,2995,2580,86.1,415
+45504,Whole Organic Omega 3 Milk,milk,dairy eggs,9410,8091,86.0,1319
+43394,Organic Lactose Free Whole Milk,soy lactosefree,dairy eggs,8742,7511,85.9,1231
+5514,Organic Homogenized Whole Milk,milk,dairy eggs,4095,3514,85.8,581
+47231,Ultra-Purified Water,water seltzer sparkling water,beverages,1524,1306,85.7,218
+29447,"Milk, Organic, Vitamin D",milk,dairy eggs,20770,17753,85.5,3017
+38689,Organic Reduced Fat Milk,milk,dairy eggs,36869,31394,85.2,5475
+34197,Goat Milk,milk,dairy eggs,5353,4551,85.0,802
+24852,Banana,fresh fruits,produce,491291,415166,84.5,76125
+31720,Organic  Whole Milk,milk,dairy eggs,10102,8494,84.1,1608
+39180,Organic Lowfat 1% Milk,milk,dairy eggs,15352,12914,84.1,2438
+2748,Organic Reduced Fat Omega-3 Milk,milk,dairy eggs,5299,4445,83.9,854
+20940,Organic Low Fat Milk,milk,dairy eggs,8806,7376,83.8,1430
+24521,Lowfat Goat Milk,milk,dairy eggs,1198,1004,83.8,194
+13166,"Organic Milk Reduced Fat, 2% Milkfat",milk,dairy eggs,13119,10984,83.7,2135
+13176,Bag of Organic Bananas,fresh fruits,produce,394930,329275,83.4,65655
+36011,Organic Fat Free Milk,milk,dairy eggs,27402,22824,83.3,4578
+27845,Organic Whole Milk,milk,dairy eggs,142813,118684,83.1,24129
+117,Petit Suisse Fruit,specialty cheeses,dairy eggs,3756,3113,82.9,643
+1157,Wheat Sandwich Bread,bread,bakery,1059,877,82.8,182
+27511,"Milk, Organic, Fat Free",milk,dairy eggs,2687,2221,82.7,466
+38928,0% Greek Strained Yogurt,yogurt,dairy eggs,13651,11287,82.7,2364
+35470,Water Mineral,water seltzer sparkling water,beverages,2282,1885,82.6,397
+1402,Plain Soymilk Creamer,soy lactosefree,dairy eggs,2315,1909,82.5,406
+13806,1% Milkfat Low Fat Vitamin A & D Milk,milk,dairy eggs,1527,1260,82.5,267
+29118,French Vanilla Soy Creamer,soy lactosefree,dairy eggs,3767,3109,82.5,658
+2677,Yerba Mate Sparkling Classic Gold,tea,beverages,1249,1025,82.1,224
+14371,Organic Nonfat Milk,milk,dairy eggs,3137,2576,82.1,561
+20082,Organic Whole Milk with DHA Omega-3,milk,dairy eggs,14051,11539,82.1,2512
+49609,Very Berry Flavor Sparking Mineral Water,water seltzer sparkling water,beverages,1276,1048,82.1,228
+31651,Extra Fancy Unsalted Mixed Nuts,nuts seeds dried fruit,snacks,10030,8209,81.8,1821
+32403,Fat Free Skim Milk,milk,dairy eggs,9462,7717,81.6,1745
+12384,Organic Lactose Free 1% Lowfat Milk,soy lactosefree,dairy eggs,7838,6390,81.5,1448
+24024,1% Lowfat Milk,milk,dairy eggs,14692,11970,81.5,2722
+5479,Italian Sparkling Mineral Water,water seltzer sparkling water,beverages,32069,26119,81.4,5950
+6347,Unsweetened Almond Milk,soy lactosefree,dairy eggs,6697,5443,81.3,1254
+14702,Maple Honey Ham,lunch meat,deli,4219,3432,81.3,787
+14947,Pure Sparkling Water,water seltzer sparkling water,beverages,30009,24410,81.3,5599
+19660,Spring Water,water seltzer sparkling water,beverages,58312,47392,81.3,10920
+46149,Zero Calorie Cola,soft drinks,beverages,8905,7238,81.3,1667
+40852,Lactose Free Fat Free Milk,soy lactosefree,dairy eggs,4817,3909,81.2,908
+1463,Organic Milk,milk,dairy eggs,28850,23404,81.1,5446
+13560,A+ Cinnamon Sweet Potato Pancakes,frozen breakfast,frozen,2646,2145,81.1,501
+14084,Organic Unsweetened Vanilla Almond Milk,soy lactosefree,dairy eggs,16479,13370,81.1,3109
+6948,Organic Original Almond Milk,soy lactosefree,dairy eggs,10380,8407,81.0,1973
+22610,Reduced Fat 2% Lactose-Free Milk,soy lactosefree,dairy eggs,3172,2568,81.0,604
+35417,Reduced Fat Milk 2%,milk,dairy eggs,2348,1901,81.0,447
+23383,Super Natural Organic Whole Milk,milk,dairy eggs,2248,1819,80.9,429
+33572,Lactose Free 2% Reduced Fat Milk,soy lactosefree,dairy eggs,7402,5973,80.7,1429
+5785,Organic Reduced Fat 2% Milk,milk,dairy eggs,49374,39820,80.6,9554

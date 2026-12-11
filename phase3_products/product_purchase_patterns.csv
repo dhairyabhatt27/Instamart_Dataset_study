@@ -1,0 +1,6 @@
+product_type,product_count,avg_reorder_rate_pct
+Staple Items (70%+),1334,74.3
+High Repeat (50-70%),8765,58.8
+Medium Repeat (30-50%),7517,41.2
+Low Repeat (10-30%),2602,22.6
+One-Time (0-10%),252,6.7

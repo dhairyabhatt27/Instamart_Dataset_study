@@ -1,0 +1,7 @@
+reorder_behavior,customer_count,percentage,avg_reorder_rate,avg_total_items
+0% (All New Items),1900,0.9,0.0,17.0
+1-20% (Explorers),26606,12.9,13.2,44.0
+21-40% (Mixed),60714,29.4,30.8,77.0
+41-60% (Loyal),65210,31.6,49.9,149.0
+61-80% (Very Loyal),44159,21.4,68.9,323.0
+81-100% (Repeat Buyers),7620,3.7,84.6,518.0
