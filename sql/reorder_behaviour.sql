@@ -3,7 +3,9 @@
                 o.user_id,
                 COUNT(*) as total_items,
                 SUM(op.reordered) as reordered_items,
-                ROUND(AVG(op.reordered) * 100, 1) as reorder_rate
+                -- keep the exact rate for bucketing; rounding first pushed
+                -- rates like 0.04% into the "0% (All New Items)" bucket
+                AVG(op.reordered) * 100.0 as reorder_rate
             FROM orders o
             JOIN order_products op ON o.order_id = op.order_id
             GROUP BY o.user_id
@@ -23,12 +25,4 @@
             ROUND(AVG(total_items), 0) as avg_total_items
         FROM user_reorder_stats
         GROUP BY reorder_behavior
-        ORDER BY 
-            CASE 
-                WHEN reorder_rate = 0 THEN 1
-                WHEN reorder_rate <= 20 THEN 2
-                WHEN reorder_rate <= 40 THEN 3
-                WHEN reorder_rate <= 60 THEN 4
-                WHEN reorder_rate <= 80 THEN 5
-                ELSE 6
-            END
+        ORDER BY MIN(reorder_rate)

@@ -33,11 +33,12 @@
                 frequency,
                 total_items,
                 avg_basket_size,
-                CASE 
+                -- must match rfm_segment_summary.sql (30 = "30+ days" -> score 1)
+                CASE
                     WHEN recency_days <= 7 THEN 5
                     WHEN recency_days <= 14 THEN 4
                     WHEN recency_days <= 21 THEN 3
-                    WHEN recency_days <= 30 THEN 2
+                    WHEN recency_days < 30 THEN 2
                     ELSE 1
                 END as r_score,
                 NTILE(5) OVER (ORDER BY frequency) as f_score,
@@ -64,9 +65,9 @@
             COUNT(*) as customer_count,
             SUM(total_items) as total_items_purchased,
             ROUND(AVG(total_items), 0) as avg_items_per_customer,
-            ROUND(SUM(total_items) * 100.0 / SUM(SUM(total_items)) OVER (), 1) as pct_of_total_volume,
-            -- Value score: combines count and spending
-            ROUND(COUNT(*) * AVG(total_items), 0) as segment_value_score
+            ROUND(SUM(total_items) * 100.0 / SUM(SUM(total_items)) OVER (), 1) as pct_of_total_volume
+            -- (removed segment_value_score: COUNT(*) * AVG(x) is just SUM(x),
+            --  so it was an exact copy of total_items_purchased)
         FROM segments
         GROUP BY segment
-        ORDER BY segment_value_score DESC
+        ORDER BY total_items_purchased DESC

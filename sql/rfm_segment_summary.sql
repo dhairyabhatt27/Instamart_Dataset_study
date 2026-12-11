@@ -17,7 +17,6 @@
         rfm_base AS (
             SELECT 
                 o.user_id,
-                MAX(o.order_number) as total_orders,
                 ur.recency_days,
                 COUNT(DISTINCT o.order_id) as frequency,
                 AVG(bs.basket_size) as avg_basket_size
@@ -32,11 +31,13 @@
                 recency_days,
                 frequency,
                 avg_basket_size,
-                CASE 
+                -- days_since_prior_order is capped at 30, so "<= 30" never let
+                -- anyone reach score 1. 30 now means "30+ days" -> score 1.
+                CASE
                     WHEN recency_days <= 7 THEN 5
                     WHEN recency_days <= 14 THEN 4
                     WHEN recency_days <= 21 THEN 3
-                    WHEN recency_days <= 30 THEN 2
+                    WHEN recency_days < 30 THEN 2
                     ELSE 1
                 END as r_score,
                 NTILE(5) OVER (ORDER BY frequency) as f_score,
@@ -68,7 +69,8 @@
             segment,
             COUNT(*) as customer_count,
             ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER (), 1) as percentage,
-            ROUND(AVG(recency_days), 1) as avg_days_since_last_order,
+            -- gap between the customer's last two orders (no real dates exist)
+            ROUND(AVG(recency_days), 1) as avg_last_order_gap_days,
             ROUND(AVG(frequency), 1) as avg_total_orders,
             ROUND(AVG(avg_basket_size), 1) as avg_items_per_order,
             ROUND(AVG(r_score), 1) as avg_recency_score,

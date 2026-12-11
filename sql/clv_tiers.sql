@@ -35,11 +35,13 @@
                 lifetime_orders,
                 total_items_lifetime,
                 clv_score,
-                CASE 
-                    WHEN percentile >= 90 THEN 'Platinum'
-                    WHEN percentile >= 75 THEN 'Gold'
-                    WHEN percentile >= 50 THEN 'Silver'
-                    ELSE 'Bronze'
+                -- NTILE(100) returns 1..100, so "> 90" is the top 10 buckets (top 10%).
+                -- ">= 90" would take 11 buckets (11%) and shift every tier boundary.
+                CASE
+                    WHEN percentile > 90 THEN 'Platinum'   -- top 10%
+                    WHEN percentile > 75 THEN 'Gold'       -- next 15%
+                    WHEN percentile > 50 THEN 'Silver'     -- next 25%
+                    ELSE 'Bronze'                          -- bottom 50%
                 END as clv_tier
             FROM clv_ranked
         )

@@ -1,4 +1,10 @@
--- Active: 1760549672219@@127.0.0.1@3306
+-- Schema for instacart.db (SQLite). Run by populate_tables.py.
+DROP TABLE IF EXISTS order_products;
+DROP TABLE IF EXISTS orders;
+DROP TABLE IF EXISTS products;
+DROP TABLE IF EXISTS aisles;
+DROP TABLE IF EXISTS departments;
+
 CREATE TABLE departments (
     department_id INTEGER PRIMARY KEY,
     department TEXT

@@ -11,12 +11,15 @@
             INNER JOIN user_last_order ulo 
                 ON o.user_id = ulo.user_id AND o.order_number = ulo.max_order_num
         )
-        SELECT 
-            CASE 
+        -- NOTE: Instacart has no order dates. "Recency" here is the gap (in days)
+        -- between a customer's last two orders, and the dataset caps that gap
+        -- at 30, so a value of 30 means "30 days or more".
+        SELECT
+            CASE
                 WHEN recency_days <= 7 THEN '0-7 days (Very Recent)'
                 WHEN recency_days <= 14 THEN '8-14 days (Recent)'
                 WHEN recency_days <= 21 THEN '15-21 days (Moderate)'
-                WHEN recency_days <= 30 THEN '22-30 days (At Risk)'
+                WHEN recency_days < 30 THEN '22-29 days (At Risk)'
                 ELSE '30+ days (High Risk)'
             END as recency_bucket,
             COUNT(*) as customer_count,
@@ -24,11 +27,4 @@
         FROM user_recency
         WHERE recency_days IS NOT NULL
         GROUP BY recency_bucket
-        ORDER BY 
-            CASE 
-                WHEN recency_days <= 7 THEN 1
-                WHEN recency_days <= 14 THEN 2
-                WHEN recency_days <= 21 THEN 3
-                WHEN recency_days <= 30 THEN 4
-                ELSE 5
-            END
+        ORDER BY MIN(recency_days)

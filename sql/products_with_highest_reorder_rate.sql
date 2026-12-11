@@ -14,5 +14,6 @@
         JOIN departments d ON p.department_id = d.department_id
         GROUP BY p.product_id, p.product_name, a.aisle, d.department
         HAVING total_orders >= 1000
-        ORDER BY reorder_rate_pct DESC
+        -- sort on the unrounded rate so ties at 1 decimal are ordered correctly
+        ORDER BY AVG(op.reordered) DESC, total_orders DESC
         LIMIT 50;
